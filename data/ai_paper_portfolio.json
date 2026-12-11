@@ -1833,6 +1833,17 @@
       "strategy_realized_pnl": 0,
       "strategy_unrealized_pnl": 0,
       "market_session_open": false
+    },
+    {
+      "at": "2026-12-11T06:27:26.634771+00:00",
+      "equity": 10015.0,
+      "cash": 10015.0,
+      "open_value": 0,
+      "strategy_version": "v4_autonomous_research_live",
+      "strategy_equity": 10000.0,
+      "strategy_realized_pnl": 0,
+      "strategy_unrealized_pnl": 0,
+      "market_session_open": false
     }
   ],
   "decisions": [
@@ -2232,8 +2243,8 @@
       "strategy_version": "v4_autonomous_research_live"
     }
   ],
-  "updated_at": "2026-12-10T03:59:12.155486+00:00",
-  "last_processed_snapshot": "2026-12-10T03:59:11.993588+00:00",
+  "updated_at": "2026-12-11T06:27:26.634771+00:00",
+  "last_processed_snapshot": "2026-12-11T06:27:26.600959+00:00",
   "strategy_version": "v4_autonomous_research_live",
   "paper_market_session_open": false,
   "market_clock_state": "closed",
