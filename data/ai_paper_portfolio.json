@@ -1943,6 +1943,17 @@
       "strategy_realized_pnl": 0,
       "strategy_unrealized_pnl": 0,
       "market_session_open": false
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "equity": 10015.0,
+      "cash": 10015.0,
+      "open_value": 0,
+      "strategy_version": "v4_autonomous_research_live",
+      "strategy_equity": 10000.0,
+      "strategy_realized_pnl": 0,
+      "strategy_unrealized_pnl": 0,
+      "market_session_open": true
     }
   ],
   "decisions": [
@@ -2340,13 +2351,76 @@
       "score": 75.4,
       "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
       "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "ticker": "AVGO",
+      "contract": "AVGO261224C00350000",
+      "action": "skip",
+      "score": 80.5,
+      "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "ticker": "AVGO",
+      "contract": "AVGO261224C00340000",
+      "action": "skip",
+      "score": 80.1,
+      "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "ticker": "AVGO",
+      "contract": "AVGO261224C00345000",
+      "action": "skip",
+      "score": 80.0,
+      "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "ticker": "AVGO",
+      "contract": "AVGO261224C00342500",
+      "action": "skip",
+      "score": 77.3,
+      "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "ticker": "AVGO",
+      "contract": "AVGO261223C00335000",
+      "action": "skip",
+      "score": 75.9,
+      "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "ticker": "AVGO",
+      "contract": "AVGO261223C00340000",
+      "action": "skip",
+      "score": 75.3,
+      "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-17T18:15:11.224453+00:00",
+      "ticker": "AVGO",
+      "contract": "AVGO261223C00345000",
+      "action": "skip",
+      "score": 75.0,
+      "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
     }
   ],
-  "updated_at": "2026-12-17T03:26:33.866431+00:00",
-  "last_processed_snapshot": "2026-12-17T03:26:33.804002+00:00",
+  "updated_at": "2026-12-17T18:15:11.224453+00:00",
+  "last_processed_snapshot": "2026-12-17T18:15:11.202918+00:00",
   "strategy_version": "v4_autonomous_research_live",
-  "paper_market_session_open": false,
-  "market_clock_state": "closed",
+  "paper_market_session_open": true,
+  "market_clock_state": "open",
   "autonomous": true,
   "autonomous_policy": {
     "strategy_version": "v4_autonomous_research_live",
