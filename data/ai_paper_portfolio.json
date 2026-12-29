@@ -2174,6 +2174,17 @@
       "strategy_realized_pnl": 0,
       "strategy_unrealized_pnl": 0,
       "market_session_open": false
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "equity": 10015.0,
+      "cash": 10015.0,
+      "open_value": 0,
+      "strategy_version": "v4_autonomous_research_live",
+      "strategy_equity": 10000.0,
+      "strategy_realized_pnl": 0,
+      "strategy_unrealized_pnl": 0,
+      "market_session_open": true
     }
   ],
   "decisions": [
@@ -2670,13 +2681,85 @@
       "score": 74.6,
       "reason": "execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable; theta burden above autonomous policy",
       "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "SPY",
+      "contract": "SPY270104C00726000",
+      "action": "skip",
+      "score": 74.9,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable; theta burden above autonomous policy",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "SPY",
+      "contract": "SPY270104C00725000",
+      "action": "skip",
+      "score": 74.9,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "VOO",
+      "contract": "VOO270115C00640000",
+      "action": "skip",
+      "score": 78.5,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "VOO",
+      "contract": "VOO270115C00630000",
+      "action": "skip",
+      "score": 78.3,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "VOO",
+      "contract": "VOO270115C00635000",
+      "action": "skip",
+      "score": 78.4,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "VOO",
+      "contract": "VOO270115C00625000",
+      "action": "skip",
+      "score": 77.9,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "VOO",
+      "contract": "VOO270115C00615000",
+      "action": "skip",
+      "score": 77.8,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
+    },
+    {
+      "at": "2026-12-29T20:40:04.464320+00:00",
+      "ticker": "VOO",
+      "contract": "VOO270115C00645000",
+      "action": "skip",
+      "score": 77.6,
+      "reason": "recent deep research evidence required; execution-grade real-time option data required for current strategy; DTE outside autonomous policy; option quote is stale or timestamp unavailable",
+      "strategy_version": "v4_autonomous_research_live"
     }
   ],
-  "updated_at": "2026-12-28T23:14:14.522404+00:00",
-  "last_processed_snapshot": "2026-12-28T23:14:14.430455+00:00",
+  "updated_at": "2026-12-29T20:40:04.464320+00:00",
+  "last_processed_snapshot": "2026-12-29T20:40:04.059292+00:00",
   "strategy_version": "v4_autonomous_research_live",
-  "paper_market_session_open": false,
-  "market_clock_state": "postmarket",
+  "paper_market_session_open": true,
+  "market_clock_state": "open",
   "autonomous": true,
   "autonomous_policy": {
     "strategy_version": "v4_autonomous_research_live",
